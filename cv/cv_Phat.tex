@@ -66,19 +66,13 @@
   #4
 }
 \newcounter{pubcounter}
-\newcommand{\pubentrybody}[2]{%
-  \vspace{0.045cm}
-  \noindent\small\linespread{0.97}\selectfont\begin{tabularx}{\textwidth}{@{}p{0.78cm}@{}X@{}}
-  #1 & #2
-  \end{tabularx}
-  \normalsize
-}
 \newcommand{\pubentry}[2]{%
   \stepcounter{pubcounter}%
-  \pubentrybody{[\thepubcounter]}{#2}%
-}
-\newcommand{\otherpubentry}[2]{%
-  \pubentrybody{}{#2}%
+  \vspace{0.045cm}
+  \noindent\small\linespread{0.97}\selectfont\begin{tabularx}{\textwidth}{@{}p{0.78cm}@{}X@{}}
+  [\thepubcounter] & #2
+  \end{tabularx}
+  \normalsize
 }
 \newcommand{\rolenote}[1]{%
   \vspace{0.02cm}
@@ -144,7 +138,7 @@
 \end{minipage}
 
 \sectiontitle{Executive Summary}
-Lecturer and researcher at HCMUT, VNU-HCM, with an M.Eng.\ by Research in Computer Science and 45 selected peer-reviewed papers listed in this CV, including 10+ Q1 journal articles (ESWA, EAAI, MLJ, JNCA, CAEAI, JISA) and 20+ papers across CORE A*/A main-conferences and affiliated tracks/workshops (SIGKDD, SANER, ICDM, ASE, EMNLP, EACL, WSDM, WACV, CIKM, ISSRE, ICSOC, ICSA, ESORICS, AsiaCCS). My research focuses on the security and reliability of LLM agent systems, including cross-session memory leakage auditing, reliability estimation, analysis of model-generated code, and capability enforcement. This work builds on experience in differential privacy, privacy-preserving distributed systems, and software supply-chain security. I am seeking a PhD at the intersection of trustworthy AI, software engineering, and security and privacy, with a focus on developing rigorous methods for analysing, evaluating, and securing AI systems.
+Lecturer and researcher at HCMUT, VNU-HCM, with an M.Eng.\ by Research in Computer Science and 40+ peer-reviewed papers, including 10+ Q1 journal articles (ESWA, EAAI, MLJ, JNCA, CAEAI, JISA) and 20+ papers across CORE A*/A main-conferences and affiliated tracks/workshops (SIGKDD, SANER, ICDM, ASE, EMNLP, EACL, WSDM, WACV, CIKM, ISSRE, ICSOC, ICSA, ESORICS, AsiaCCS). My research focuses on the security and reliability of LLM agent systems, including cross-session memory leakage auditing, reliability estimation, analysis of model-generated code, and capability enforcement. This work builds on experience in differential privacy, privacy-preserving distributed systems, and software supply-chain security. I am seeking a PhD at the intersection of trustworthy AI, software engineering, and security and privacy, with a focus on developing rigorous methods for analysing, evaluating, and securing AI systems.
 
 \sectiontitle{Educational Background}
 \entry{2021 -- 2023}{Ho Chi Minh City University of Technology, VNU-HCM}
@@ -218,7 +212,6 @@ This line rests on five years of work in privacy-preserving distributed systems 
   \item \textbf{Languages}: Vietnamese (native); English (IELTS 7.0).
 \end{itemize}
 \sectiontitle{Publications}
-\noindent\small Selected peer-reviewed papers (45 entries, including accepted work). The \href{https://leotttphat.github.io/publications/}{full publication list} also includes earlier work. Preprints and workshop presentations are listed separately without numbering.\par\normalsize
 \begin{itemize}
   \item \textbf{CORE A*/A conferences}: SIGKDD 2027 (A*), 2x SANER 2027 (A), ICDM 2026 (A*), ASE 2026 (A*, NIER), 5x WSDM 2027 (A), AsiaCCS 2027 (A), EACL 2027 (A, Findings), WACV 2027 (A), CIKM 2026 (A), ISSRE 2026 (A), 5x ICSOC 2026 (A), ICSOC 2025 (A); EMNLP 2026 (A*, Findings track), ICSA 2026 Companion (A), SecAssure@ESORICS 2026 (A), ICSOC 2024 workshops (A), and AIED 2025 Companion (A).
   \item \textbf{Q1 journals}: \textit{Expert Systems with Applications}, \textit{J. Network \& Computer Applications}, \textit{Engineering Applications of AI}, \textit{High-Confidence Computing}, \textit{Ad Hoc Networks}, \textit{Computer Networks}, \textit{Journal of Information Security and Applications}, \textit{J. Systems Architecture}, \textit{Information Systems}, \textit{Pervasive \& Mobile Computing}, \textit{Int. J. Information Security}.
@@ -288,10 +281,10 @@ This line rests on five years of work in privacy-preserving distributed systems 
 \pubentry{2025}{\textbf{[AIED-C'25]} Duc Nguyen, Dong Le, Long Nguyen, Quyen Vu, Tran Le, Dung Nguyen, Nga Huynh, Huong Nguyen, \me, Dang Le, Sang Truong, Sanmi Koyejo, Cuong Le, Tho Quan, ``\href{https://doi.org/10.1007/978-3-031-99264-3\_25}{Riding on the Back of a Whale: A Hackathon Framework for Introducing High School Students to Large Language Models},'' \textit{International Conference on Artificial Intelligence in Education (AIED 2025) --- Companion, CCIS, pp. 201--209}, 2025. \textcolor{red}{(CORE Rank A)}}
 
 \groupheading{Preprints}
-\otherpubentry{2026}{\textbf{[arXiv'26]} \me, Tung Kieu, Xuan-Bach Le, Son X. Ha, Duc Kieu, Bin Yang, and Christian S. Jensen, ``\href{https://arxiv.org/abs/2610.16035}{SemReuse: Certified Reuse of Cached Natural-Language Views for Semantic Operators},'' \textit{arXiv preprint arXiv:2610.16035 [cs.DB]}, October 2026. \href{https://github.com/LeoTTTPhat/semreuse}{Code}.}
+\pubentry{2026}{\textbf{[arXiv'26]} \me, Tung Kieu, Xuan-Bach Le, Son X. Ha, Duc Kieu, Bin Yang, and Christian S. Jensen, ``\href{https://arxiv.org/abs/2610.16035}{SemReuse: Certified Reuse of Cached Natural-Language Views for Semantic Operators},'' \textit{arXiv preprint arXiv:2610.16035 [cs.DB]}, October 2026. \href{https://github.com/LeoTTTPhat/semreuse}{Code}.}
 
 \groupheading{Workshop Presentations}
-\otherpubentry{2026}{\textbf{[JAWs@ASE'26]} Xuan-Bach Le and \me, ``\href{https://conf.researchr.org/home/ase-2026/jaws-2-2026}{When the Judge Is the Bottleneck: Measuring Where an Adversarial NL-to-LTL Loop Actually Fails},'' \textit{Journal Ahead Workshop (JAWs 2), co-located with ASE 2026}, Munich, Germany, 12 October 2026. Accepted workshop presentation.}
+\pubentry{2026}{\textbf{[JAWs@ASE'26]} Xuan-Bach Le and \me, ``\href{https://conf.researchr.org/home/ase-2026/jaws-2-2026}{When the Judge Is the Bottleneck: Measuring Where an Adversarial NL-to-LTL Loop Actually Fails},'' \textit{Journal Ahead Workshop (JAWs 2), co-located with ASE 2026}, Munich, Germany, 12 October 2026. Accepted workshop presentation.}
 
 \sectiontitle{Teaching Experience}
 \entry{Jun 2024 -- present}{Department of Software Engineering, HCMUT}
