@@ -1288,20 +1288,6 @@ html[data-theme="dark"] .paper-visual img {
 .pub-item--figure {
   grid-template-columns: 56px minmax(0, 1fr) 220px;
 }
-/* Let a long title use the full row before the text and figure columns. */
-.pub-item--full-title {
-  row-gap: 0;
-}
-.pub-item--full-title > .pub-title {
-  grid-column: 2 / -1;
-  text-wrap: wrap;
-}
-.pub-item--full-title > .pub-details {
-  grid-column: 2;
-}
-.pub-item--full-title > .pub-figure {
-  grid-column: 3;
-}
 .pub-figure {
   align-self: start;
   min-width: 0;
@@ -2084,11 +2070,6 @@ pre {
   .pub-year {
     padding-top: 0;
     font-size: var(--text-2xs);
-  }
-  .pub-item--full-title > .pub-title,
-  .pub-item--full-title > .pub-details,
-  .pub-item--full-title > .pub-figure {
-    grid-column: 1;
   }
   .pub-title {
     font-size: var(--text-md);
