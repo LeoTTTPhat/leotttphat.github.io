@@ -2,6 +2,8 @@
 
 The website serves `../cv_Phat.pdf`. Its editable source is `cv_Phat.tex`.
 
+Keep this public CV general, focused on professional roles, research, teaching, publications, awards, and service.
+
 Build from the repository root with a TeX Live installation:
 
 ```sh
