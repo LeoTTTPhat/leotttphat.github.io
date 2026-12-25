@@ -17,6 +17,8 @@ Render and inspect the resulting PDF before replacing the website download. Upda
 
 The November 2026 update adds Injected Gold, Removal Without Revocation, TRAVA, Conspicuity Collapse, SemReuse, and the JAWs workshop presentation. Existing education, experience, skills, teaching, awards, service, and referees are retained.
 
+The 25 December 2026 update adds the newly accepted AAMAS, WSDM short, PerCom, ICSE NIER and ICSA 2027 papers, removes the AAAI 2026 workshop paper, and refreshes the publication counts.
+
 New-entry checks used the [co-author publication list](https://lexuanbach.github.io/), the TRAVA manuscript, the [SemReuse arXiv record](https://arxiv.org/abs/2610.16035), and the [JAWs program](https://conf.researchr.org/home/ase-2026/jaws-2-2026). TRAVA uses the manuscript's author order and equal-contribution marks and is labelled EACL Findings. Conspicuity Collapse uses the website's 2027 volume year, with its October 2026 online date stated separately. The AsiaCCS rate includes conditional acceptances, matching the co-author's current record. Preprints and workshop presentations have their own subsections.
 
 Keep Injected Gold (KDD 2027) and TRAVA (EACL 2027 Findings) unlinked until their final versions are complete.
